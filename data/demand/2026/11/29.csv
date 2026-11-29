@@ -398,3 +398,193 @@ ts,gpu,source,metric,value
 2026-11-29T09:00Z,V100,RunPod Community,stock,1
 2026-11-29T09:00Z,V100,Vast.ai,gpus_rented,160
 2026-11-29T09:00Z,V100,Vast.ai,gpus_total,201
+2026-11-29T18:00Z,A10,AWS,interrupt_pct,21.03
+2026-11-29T18:00Z,A10,AWS,spot_discount_pct,58.53
+2026-11-29T18:00Z,A10,Vast.ai,gpus_rented,17
+2026-11-29T18:00Z,A10,Vast.ai,gpus_total,19
+2026-11-29T18:00Z,A100 40GB,AWS,interrupt_pct,11.73
+2026-11-29T18:00Z,A100 40GB,AWS,spot_discount_pct,49.75
+2026-11-29T18:00Z,A100 40GB,Akash,gpus_rented,0
+2026-11-29T18:00Z,A100 40GB,Akash,gpus_total,2
+2026-11-29T18:00Z,A100 40GB,Clore.ai,gpus_rented,9
+2026-11-29T18:00Z,A100 40GB,Clore.ai,gpus_total,23
+2026-11-29T18:00Z,A100 40GB,Nosana,gpus_rented,10
+2026-11-29T18:00Z,A100 40GB,Nosana,gpus_total,10
+2026-11-29T18:00Z,A100 40GB,Vast.ai,gpus_rented,223
+2026-11-29T18:00Z,A100 40GB,Vast.ai,gpus_total,287
+2026-11-29T18:00Z,A100 80GB,AWS,interrupt_pct,14.17
+2026-11-29T18:00Z,A100 80GB,AWS,spot_discount_pct,57.33
+2026-11-29T18:00Z,A100 80GB,Akash,gpus_rented,93
+2026-11-29T18:00Z,A100 80GB,Akash,gpus_total,120
+2026-11-29T18:00Z,A100 80GB,Clore.ai,gpus_rented,1
+2026-11-29T18:00Z,A100 80GB,Clore.ai,gpus_total,2
+2026-11-29T18:00Z,A100 80GB,Lium,gpus_rented,46
+2026-11-29T18:00Z,A100 80GB,Lium,gpus_total,62
+2026-11-29T18:00Z,A100 80GB,Nosana,gpus_rented,14
+2026-11-29T18:00Z,A100 80GB,Nosana,gpus_total,14
+2026-11-29T18:00Z,A100 80GB,RunPod Secure,stock,2
+2026-11-29T18:00Z,A100 80GB,Vast.ai,gpus_rented,268
+2026-11-29T18:00Z,A100 80GB,Vast.ai,gpus_total,298
+2026-11-29T18:00Z,A100 80GB,io.net,gpus_rented,8
+2026-11-29T18:00Z,A100 80GB,io.net,gpus_total,8
+2026-11-29T18:00Z,A40,RunPod Secure,stock,3
+2026-11-29T18:00Z,A40,Vast.ai,gpus_rented,56
+2026-11-29T18:00Z,A40,Vast.ai,gpus_total,74
+2026-11-29T18:00Z,B200,AWS,interrupt_pct,10.83
+2026-11-29T18:00Z,B200,AWS,spot_discount_pct,81
+2026-11-29T18:00Z,B200,Lium,gpus_rented,135
+2026-11-29T18:00Z,B200,Lium,gpus_total,175
+2026-11-29T18:00Z,B200,RunPod Secure,stock,1
+2026-11-29T18:00Z,B200,Vast.ai,gpus_rented,201
+2026-11-29T18:00Z,B200,Vast.ai,gpus_total,233
+2026-11-29T18:00Z,B300,AWS,interrupt_pct,2.5
+2026-11-29T18:00Z,B300,AWS,spot_discount_pct,86
+2026-11-29T18:00Z,B300,Akash,gpus_rented,16
+2026-11-29T18:00Z,B300,Akash,gpus_total,16
+2026-11-29T18:00Z,B300,Lium,gpus_rented,274
+2026-11-29T18:00Z,B300,Lium,gpus_total,333
+2026-11-29T18:00Z,B300,RunPod Secure,stock,1
+2026-11-29T18:00Z,B300,Scaleway,stock,0
+2026-11-29T18:00Z,B300,Vast.ai,gpus_rented,120
+2026-11-29T18:00Z,B300,Vast.ai,gpus_total,154
+2026-11-29T18:00Z,B300,io.net,gpus_rented,8
+2026-11-29T18:00Z,B300,io.net,gpus_total,8
+2026-11-29T18:00Z,H100 NVL,Clore.ai,gpus_rented,0
+2026-11-29T18:00Z,H100 NVL,Clore.ai,gpus_total,8
+2026-11-29T18:00Z,H100 NVL,Vast.ai,gpus_rented,29
+2026-11-29T18:00Z,H100 NVL,Vast.ai,gpus_total,41
+2026-11-29T18:00Z,H100 PCIe,Scaleway,stock,1
+2026-11-29T18:00Z,H100 PCIe,Vast.ai,gpus_rented,21
+2026-11-29T18:00Z,H100 PCIe,Vast.ai,gpus_total,24
+2026-11-29T18:00Z,H100 PCIe,io.net,gpus_rented,10
+2026-11-29T18:00Z,H100 PCIe,io.net,gpus_total,10
+2026-11-29T18:00Z,H100 SXM,AWS,interrupt_pct,3.75
+2026-11-29T18:00Z,H100 SXM,AWS,spot_discount_pct,63.2
+2026-11-29T18:00Z,H100 SXM,Akash,gpus_rented,36
+2026-11-29T18:00Z,H100 SXM,Akash,gpus_total,64
+2026-11-29T18:00Z,H100 SXM,Clore.ai,gpus_rented,0
+2026-11-29T18:00Z,H100 SXM,Clore.ai,gpus_total,1
+2026-11-29T18:00Z,H100 SXM,Lium,gpus_rented,79
+2026-11-29T18:00Z,H100 SXM,Lium,gpus_total,146
+2026-11-29T18:00Z,H100 SXM,RunPod Secure,stock,2
+2026-11-29T18:00Z,H100 SXM,Scaleway,stock,0
+2026-11-29T18:00Z,H100 SXM,Vast.ai,gpus_rented,119
+2026-11-29T18:00Z,H100 SXM,Vast.ai,gpus_total,124
+2026-11-29T18:00Z,H100 SXM,io.net,gpus_rented,960
+2026-11-29T18:00Z,H100 SXM,io.net,gpus_total,960
+2026-11-29T18:00Z,H200,AWS,interrupt_pct,3.5
+2026-11-29T18:00Z,H200,AWS,spot_discount_pct,67.5
+2026-11-29T18:00Z,H200,Lium,gpus_rented,109
+2026-11-29T18:00Z,H200,Lium,gpus_total,170
+2026-11-29T18:00Z,H200,RunPod Secure,stock,1
+2026-11-29T18:00Z,H200,Vast.ai,gpus_rented,91
+2026-11-29T18:00Z,H200,Vast.ai,gpus_total,146
+2026-11-29T18:00Z,H200 NVL,Vast.ai,gpus_rented,161
+2026-11-29T18:00Z,H200 NVL,Vast.ai,gpus_total,210
+2026-11-29T18:00Z,H200 NVL,io.net,gpus_rented,1
+2026-11-29T18:00Z,H200 NVL,io.net,gpus_total,1
+2026-11-29T18:00Z,L4,AWS,interrupt_pct,17.5
+2026-11-29T18:00Z,L4,AWS,spot_discount_pct,55.53
+2026-11-29T18:00Z,L4,Clore.ai,gpus_rented,0
+2026-11-29T18:00Z,L4,Clore.ai,gpus_total,4
+2026-11-29T18:00Z,L4,RunPod Secure,stock,2
+2026-11-29T18:00Z,L4,Scaleway,stock,1
+2026-11-29T18:00Z,L4,Vast.ai,gpus_rented,32
+2026-11-29T18:00Z,L4,Vast.ai,gpus_total,50
+2026-11-29T18:00Z,L40,Lium,gpus_rented,18
+2026-11-29T18:00Z,L40,Lium,gpus_total,24
+2026-11-29T18:00Z,L40,Vast.ai,gpus_rented,9
+2026-11-29T18:00Z,L40,Vast.ai,gpus_total,29
+2026-11-29T18:00Z,L40,io.net,gpus_rented,2
+2026-11-29T18:00Z,L40,io.net,gpus_total,2
+2026-11-29T18:00Z,L40S,AWS,interrupt_pct,22.78
+2026-11-29T18:00Z,L40S,AWS,spot_discount_pct,58.44
+2026-11-29T18:00Z,L40S,Lium,gpus_rented,72
+2026-11-29T18:00Z,L40S,Lium,gpus_total,84
+2026-11-29T18:00Z,L40S,RunPod Secure,stock,1
+2026-11-29T18:00Z,L40S,Scaleway,stock,0
+2026-11-29T18:00Z,L40S,Vast.ai,gpus_rented,169
+2026-11-29T18:00Z,L40S,Vast.ai,gpus_total,255
+2026-11-29T18:00Z,L40S,io.net,gpus_rented,8
+2026-11-29T18:00Z,L40S,io.net,gpus_total,8
+2026-11-29T18:00Z,RTX 3090,Clore.ai,gpus_rented,149
+2026-11-29T18:00Z,RTX 3090,Clore.ai,gpus_total,323
+2026-11-29T18:00Z,RTX 3090,Lium,gpus_rented,94
+2026-11-29T18:00Z,RTX 3090,Lium,gpus_total,133
+2026-11-29T18:00Z,RTX 3090,Nosana,gpus_rented,19
+2026-11-29T18:00Z,RTX 3090,Nosana,gpus_total,33
+2026-11-29T18:00Z,RTX 3090,RunPod Secure,stock,1
+2026-11-29T18:00Z,RTX 3090,Salad,util_pct,100
+2026-11-29T18:00Z,RTX 3090,Vast.ai,gpus_rented,384
+2026-11-29T18:00Z,RTX 3090,Vast.ai,gpus_total,600
+2026-11-29T18:00Z,RTX 4090,Clore.ai,gpus_rented,73
+2026-11-29T18:00Z,RTX 4090,Clore.ai,gpus_total,282
+2026-11-29T18:00Z,RTX 4090,Lium,gpus_rented,183
+2026-11-29T18:00Z,RTX 4090,Lium,gpus_total,320
+2026-11-29T18:00Z,RTX 4090,Nosana,gpus_rented,62
+2026-11-29T18:00Z,RTX 4090,Nosana,gpus_total,72
+2026-11-29T18:00Z,RTX 4090,RunPod Secure,stock,1
+2026-11-29T18:00Z,RTX 4090,Salad,util_pct,100
+2026-11-29T18:00Z,RTX 4090,Vast.ai,gpus_rented,1158
+2026-11-29T18:00Z,RTX 4090,Vast.ai,gpus_total,1482
+2026-11-29T18:00Z,RTX 4090,io.net,gpus_rented,616
+2026-11-29T18:00Z,RTX 4090,io.net,gpus_total,616
+2026-11-29T18:00Z,RTX 5090,Clore.ai,gpus_rented,235
+2026-11-29T18:00Z,RTX 5090,Clore.ai,gpus_total,503
+2026-11-29T18:00Z,RTX 5090,Lium,gpus_rented,439
+2026-11-29T18:00Z,RTX 5090,Lium,gpus_total,515
+2026-11-29T18:00Z,RTX 5090,Nosana,gpus_rented,25
+2026-11-29T18:00Z,RTX 5090,Nosana,gpus_total,43
+2026-11-29T18:00Z,RTX 5090,RunPod Secure,stock,1
+2026-11-29T18:00Z,RTX 5090,Salad,util_pct,94
+2026-11-29T18:00Z,RTX 5090,Vast.ai,gpus_rented,2308
+2026-11-29T18:00Z,RTX 5090,Vast.ai,gpus_total,2967
+2026-11-29T18:00Z,RTX 6000 Ada,Lium,gpus_rented,6
+2026-11-29T18:00Z,RTX 6000 Ada,Lium,gpus_total,30
+2026-11-29T18:00Z,RTX 6000 Ada,Nosana,gpus_rented,1
+2026-11-29T18:00Z,RTX 6000 Ada,Nosana,gpus_total,2
+2026-11-29T18:00Z,RTX 6000 Ada,RunPod Secure,stock,1
+2026-11-29T18:00Z,RTX 6000 Ada,Vast.ai,gpus_rented,108
+2026-11-29T18:00Z,RTX 6000 Ada,Vast.ai,gpus_total,125
+2026-11-29T18:00Z,RTX A6000,Clore.ai,gpus_rented,1
+2026-11-29T18:00Z,RTX A6000,Clore.ai,gpus_total,1
+2026-11-29T18:00Z,RTX A6000,Lium,gpus_rented,51
+2026-11-29T18:00Z,RTX A6000,Lium,gpus_total,71
+2026-11-29T18:00Z,RTX A6000,Nosana,gpus_rented,1
+2026-11-29T18:00Z,RTX A6000,Nosana,gpus_total,2
+2026-11-29T18:00Z,RTX A6000,RunPod Secure,stock,1
+2026-11-29T18:00Z,RTX A6000,Vast.ai,gpus_rented,124
+2026-11-29T18:00Z,RTX A6000,Vast.ai,gpus_total,144
+2026-11-29T18:00Z,RTX A6000,io.net,gpus_rented,3
+2026-11-29T18:00Z,RTX A6000,io.net,gpus_total,3
+2026-11-29T18:00Z,RTX PRO 6000,Akash,gpus_rented,85
+2026-11-29T18:00Z,RTX PRO 6000,Akash,gpus_total,90
+2026-11-29T18:00Z,RTX PRO 6000,Clore.ai,gpus_rented,28
+2026-11-29T18:00Z,RTX PRO 6000,Clore.ai,gpus_total,40
+2026-11-29T18:00Z,RTX PRO 6000,Lium,gpus_rented,131
+2026-11-29T18:00Z,RTX PRO 6000,Lium,gpus_total,195
+2026-11-29T18:00Z,RTX PRO 6000,Nosana,gpus_rented,28
+2026-11-29T18:00Z,RTX PRO 6000,Nosana,gpus_total,30
+2026-11-29T18:00Z,RTX PRO 6000,Vast.ai,gpus_rented,1025
+2026-11-29T18:00Z,RTX PRO 6000,Vast.ai,gpus_total,1312
+2026-11-29T18:00Z,RTX PRO 6000,io.net,gpus_rented,2
+2026-11-29T18:00Z,RTX PRO 6000,io.net,gpus_total,2
+2026-11-29T18:00Z,T4,AWS,interrupt_pct,13.93
+2026-11-29T18:00Z,T4,AWS,spot_discount_pct,65.52
+2026-11-29T18:00Z,T4,Clore.ai,gpus_rented,1
+2026-11-29T18:00Z,T4,Clore.ai,gpus_total,4
+2026-11-29T18:00Z,T4,Vast.ai,gpus_rented,10
+2026-11-29T18:00Z,T4,Vast.ai,gpus_total,13
+2026-11-29T18:00Z,T4,io.net,gpus_rented,1
+2026-11-29T18:00Z,T4,io.net,gpus_total,1
+2026-11-29T18:00Z,V100,AWS,interrupt_pct,25
+2026-11-29T18:00Z,V100,AWS,spot_discount_pct,72.73
+2026-11-29T18:00Z,V100,Akash,gpus_rented,23
+2026-11-29T18:00Z,V100,Akash,gpus_total,46
+2026-11-29T18:00Z,V100,Clore.ai,gpus_rented,2776
+2026-11-29T18:00Z,V100,Clore.ai,gpus_total,3275
+2026-11-29T18:00Z,V100,Lium,gpus_rented,56
+2026-11-29T18:00Z,V100,Lium,gpus_total,56
+2026-11-29T18:00Z,V100,RunPod Community,stock,1
+2026-11-29T18:00Z,V100,Vast.ai,gpus_rented,137
+2026-11-29T18:00Z,V100,Vast.ai,gpus_total,189
